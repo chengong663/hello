@@ -1,0 +1,56 @@
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">上周我想找一份 2024 年的租房合同。微信电脑版的文件夹里翻了 4 分 20 秒，最后在一个叫「2024-03」的目录里，找到一串字母命名的 PDF。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">那一刻我决定把这堆东西收拾了，当天晚上就动手。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">3 年的微信文件，4,286 个，6.8 GB。两个晚上，准确说 2 小时 07 分，整理成了一个能搜的文件夹。</p>
+
+<p style="margin:52px 0 0;"><span style="display:inline-block;background:#d9482b;color:#ffffff;font-size:18px;font-weight:bold;padding:3px 14px;border-radius:7px;">01</span></p>
+<p style="font-size:21px;font-weight:bold;color:#1f2328;margin:14px 0 24px;border-bottom:3px solid #d9482b;padding-bottom:10px;">先说结果</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">找同一份合同，18 秒。文档可搜索率从 12% 到 100%。312 个月份文件夹，变成 7 个分类。顺手清出 437 个重复文件。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">不是文件变少了，是每个文件终于有了一个说人话的名字。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">以前的目录是按月份长的，三年前的文件和上个月的混在一起。现在打开就是七个文件夹：合同、发票、证件、工作文档、学习资料、生活资料、待确认。想看哪类点哪类，想找具体名字直接搜。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">重复文件是另一个收获。4,286 个文件里，有 437 个内容完全一样，很多是同一份合同被转发了三四次。脚本按文件哈希去重，只保留最早的那一份。</p>
+
+<p style="text-align:center;margin:26px 0 8px;"><img src="http://mmbiz.qpic.cn/sz_mmbiz_png/EFiamDibf71Uo7mJWFcRATOjgY9pennJra4eZicfvqIlrDmQ7iaqMGcqYtaZQdCIjjaiaJ4sXJZQdOpg1bHjPL99nlkF961o9VkWHFAKN4ahX4DY/0?from=appmsg" style="width:100%;max-width:100%;display:block;border-radius:8px;" /></p>
+<p style="text-align:center;font-size:12px;color:#9a9388;margin:0 0 26px;">整理前后对比（时间为我实际测量）</p>
+
+<p style="margin:52px 0 0;"><span style="display:inline-block;background:#d9482b;color:#ffffff;font-size:18px;font-weight:bold;padding:3px 14px;border-radius:7px;">02</span></p>
+<p style="font-size:21px;font-weight:bold;color:#1f2328;margin:14px 0 24px;border-bottom:3px solid #d9482b;padding-bottom:10px;">四步，照做就行</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">我把整个过程拆成四步，每一步都不需要懂代码。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;"><strong style="color:#1f2328;">第一步，复制一份。</strong>把微信电脑版的 WeChat Files 整个目录复制到另一块盘，原目录不要动。后面所有操作都在副本上做。复制的时候注意别选成「移动到」，微信正在运行的话先退出，避免文件被占用。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;"><strong style="color:#1f2328;">第二步，导出清单。</strong>用一个小脚本遍历副本，把路径、文件名、扩展名、大小、修改时间写进 CSV。不会写代码就用 Excel 的 Power Query 导入文件夹。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;"><strong style="color:#1f2328;">第三步，让 AI 分类改名。</strong>把 CSV 丢给 AI，用第四节那段提示词。它只输出一张映射表，不碰文件。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;"><strong style="color:#1f2328;">第四步，按映射落地。</strong>脚本按「年份/分类」把文件复制到新目录，原文件保留。最后装个 Everything，文件名一搜就出来。新目录只做两层，不再往下套文件夹，层级越深，越不想点开。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">时间大概是这么分的：复制 12 分钟，导清单 6 分钟，AI 跑三轮 25 分钟，人工复核 40 分钟，落地 35 分钟。剩下的时间，是我中途去倒了杯水，又回来把文件名规则改了两遍。整理文件最难的从来不是体力，是判断：这份东西属于哪一类，以后我会用什么名字找它。</p>
+
+<p style="margin:52px 0 0;"><span style="display:inline-block;background:#d9482b;color:#ffffff;font-size:18px;font-weight:bold;padding:3px 14px;border-radius:7px;">03</span></p>
+<p style="font-size:21px;font-weight:bold;color:#1f2328;margin:14px 0 24px;border-bottom:3px solid #d9482b;padding-bottom:10px;">关键一步：让 AI 只判断，不碰文件</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">这一步看着简单，其实最容易翻车。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">很多人一上来就让 AI「帮我整理文件夹」。它没有权限，只能给你一段看着很对的建议，最后还是你自己动手。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">正确做法是把「读文件」和「动文件」分开：<strong style="color:#d9482b;">脚本负责扫描和执行，AI 只负责看清单、做分类、起名字。</strong></p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 12px;">我给它定了三条规矩：</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 8px;">判断不了就写「待确认」，不许猜。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 8px;">新名字必须以日期开头，日期只能从文件名和修改时间里选。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">每条都要给置信度，低置信度的我人工过一遍。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">比如一个叫「扫描件005.pdf」的文件，打开一看是 2023 年的物业费发票，新名字就是「20230518_物业费发票_发票.pdf」。日期不确定的，就写「00000000_物业费发票_发票.pdf」，归到待确认。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">4,286 条清单，AI 跑了 3 轮。第一轮有 600 多条「待确认」，大多是「扫描件」「新建文档」这种没有信息的名字。人工过这 600 条花了 40 分钟，比我从头翻一遍快得多。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">这 600 条我没有全看。先按扩展名筛，PDF 和图片优先，压缩包和安装包直接归档不处理。真正需要打开确认的，大概 180 个。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;"><strong style="color:#1f2328;">AI 最值钱的地方不是替你决定，而是把 4,000 多条压缩成 600 条需要你决定的。</strong></p>
+
+<p style="margin:52px 0 0;"><span style="display:inline-block;background:#d9482b;color:#ffffff;font-size:18px;font-weight:bold;padding:3px 14px;border-radius:7px;">04</span></p>
+<p style="font-size:21px;font-weight:bold;color:#1f2328;margin:14px 0 24px;border-bottom:3px solid #d9482b;padding-bottom:10px;">可直接复制的提示词</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">我实际用的是这段：</p>
+<p style="background:#1f2328;color:#e9e4da;font-size:14px;line-height:1.95;padding:20px 18px;border-radius:8px;margin:0 0 18px;">你是一个文件整理助手。下面是我从微信文件夹导出的清单（CSV：原路径,文件名,扩展名,大小KB,修改时间）。<br />请只做分类和改名建议，不要编造文件内容。<br /><br />规则：<br />1. 分类只能选：合同 / 发票 / 证件 / 工作文档 / 学习资料 / 生活资料 / 待确认；<br />2. 新文件名格式：日期_主题_类型，例如 20240312_租房合同_合同.pdf；<br />3. 日期从文件名或修改时间里选更可靠的一个，无法确定就留空；<br />4. 判断不了就归入「待确认」，不要猜；<br />5. 输出 JSON 数组，每条包含：原路径、新文件名、分类、置信度（高/中/低）、理由（20 字内）。<br /><br />只输出 JSON，不要解释。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">这段提示词的重点不是「整理」，是「约束」。分类越少，AI 越不容易自由发挥；置信度那一栏，是留给我自己复核用的。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">我按年份分了三批，每批一千多条，输出更稳。</p>
+
+<p style="margin:52px 0 0;"><span style="display:inline-block;background:#d9482b;color:#ffffff;font-size:18px;font-weight:bold;padding:3px 14px;border-radius:7px;">05</span></p>
+<p style="font-size:21px;font-weight:bold;color:#1f2328;margin:14px 0 24px;border-bottom:3px solid #d9482b;padding-bottom:10px;">三个坑</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 8px;"><strong style="color:#d9482b;">一、微信图片是 .dat，别硬改。</strong></p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 20px;">那 2,900 多个图片文件是加密的，直接改名也打不开。我的做法是先跳过，只整理文档；要图片就单独用导出工具，别混在一起。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 8px;"><strong style="color:#d9482b;">二、AI 会按文件名瞎猜。</strong></p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 20px;">「扫描件」「新建文档」这种，它能给你编出一个主题。凡是置信度「低」的，一律人工看，别偷懒。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 8px;"><strong style="color:#d9482b;">三、用复制，不用移动。</strong></p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 20px;">第一次跑脚本我只敢复制，确认新目录能打开、文件数对得上，第二周才删的原目录。删之前留一份备份，这条没有例外。</p>
+
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">2 小时 07 分，听起来不多。但真正省下来的，是以后每一次找文件的那 4 分钟。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">下一篇，我准备试试用 AI 把一次出差攒下的 47 张票据，在 30 分钟内录完。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">在公众号后台回复关键词「文件」，我把这次的分类规则表、提示词原文和三个坑的检查清单打包好了。</p>
