@@ -1,0 +1,60 @@
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">上一篇结尾我说，要把家里三年的水电燃气账单摊开，做一张年度支出图。周末做完了，2 小时 12 分。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">36 个月，108 张账单，432 条费用明细。最后得到一张能一眼看出「哪个月不正常」的图。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">更重要的是，揪出了 3 个一直在偷偷多花钱的地方。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">起因很具体：去年 8 月水费突然翻倍，我以为是抄表错了，交了钱就算了。直到这次把三年数据摊开，才发现那个月之后，水费一直没降下来。</p>
+
+<p style="margin:52px 0 0;"><span style="display:inline-block;background:#d9482b;color:#ffffff;font-size:18px;font-weight:bold;padding:3px 14px;border-radius:7px;">01</span></p>
+<p style="font-size:21px;font-weight:bold;color:#1f2328;margin:14px 0 24px;border-bottom:3px solid #d9482b;padding-bottom:10px;">先说结果</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">三年总支出 20,280 元，平均每月 563 元。这个数字本身没什么感觉，图一出来就不一样了。我把图发给家人，大家第一反应都是「原来一个月要这么多」。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">AI 找出 3 个异常月份：2023 年 7 月电费 486 元，同比涨 68%；2024 年 1 月燃气 312 元，同比涨 52%；2024 年 8 月水费 128 元，同比涨 90%。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">电和燃气还能解释，夏天开空调、冬天开壁挂炉。水费那条不对劲。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">顺着账单去找，是马桶暗漏。修完之后，9 月水费回到 71 元。按这三个点调整，一年大概能省 700 多块。不多，但这是白捡的。</p>
+
+<p style="text-align:center;margin:26px 0 8px;"><img src="http://mmbiz.qpic.cn/sz_mmbiz_png/EFiamDibf71Up48Mhph8mjvUXJIR1iaEj59OSU1FgvscgT3u97BV9f1vyvicUMJfNq57BFQgy0PVUgYuiccMqWPeWiaQ8UYKKIfSmJBYEqC9rqRK4/0?from=appmsg" style="width:100%;max-width:100%;display:block;border-radius:8px;" /></p>
+<p style="text-align:center;font-size:12px;color:#9a9388;margin:0 0 26px;">36 个月总支出与 3 个异常月份（红柱）</p>
+
+<p style="margin:52px 0 0;"><span style="display:inline-block;background:#d9482b;color:#ffffff;font-size:18px;font-weight:bold;padding:3px 14px;border-radius:7px;">02</span></p>
+<p style="font-size:21px;font-weight:bold;color:#1f2328;margin:14px 0 24px;border-bottom:3px solid #d9482b;padding-bottom:10px;">账单怎么凑齐、怎么统一</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">三样账单，三个地方：网上国网导电费，支付宝或微信生活缴费导水费，燃气公司的 App 导气费。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">导起来也不顺。电费能按年打包，水费只能一个月一个月点，燃气 App 只保留最近 12 个月。前两年的燃气数据，是我打客服电话补的。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">导出格式完全不一样。电费有电量、阶梯、峰谷；水费有吨数，还带垃圾处理费；燃气只有方数和金额。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">我先做了一件事：统一字段。只留七列——月份、类型、账单周期、用量、单位、金额、单价。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">这里有个细节：月份用「账单周期」，不要用「出账月」。抄表日不同，出账月会把两个月的数据挤到一起。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">最后拼成一张 CSV，432 行。导账单 35 分钟，清洗对齐 25 分钟，比我想的慢。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">整理时我把垃圾处理费单独拆了一列，不然它会混在水费里，看起来像水价涨了。</p>
+
+<p style="margin:52px 0 0;"><span style="display:inline-block;background:#d9482b;color:#ffffff;font-size:18px;font-weight:bold;padding:3px 14px;border-radius:7px;">03</span></p>
+<p style="font-size:21px;font-weight:bold;color:#1f2328;margin:14px 0 24px;border-bottom:3px solid #d9482b;padding-bottom:10px;">让 AI 只做三件事</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">把 CSV 丢给 AI，我只让它做三件事：查缺失、做汇总、找异常。不让它估数，也不让它给建议。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">我试过让它直接给建议，结果它开始推荐节能灯和定时插座，离账单越来越远。后来我把「建议」两个字从提示词里删了。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">提示词是这样的，可以直接复制：</p>
+<p style="background:#1f2328;color:#e9e4da;font-size:14px;line-height:1.95;padding:20px 18px;border-radius:8px;margin:0 0 18px;">你是一个家庭能源账单分析助手。下面是我三年的水电燃气账单 CSV，字段：月份,类型,账单周期,用量,单位,金额,单价。<br /><br />请只做四件事：<br />1. 检查缺失月份和重复记录，列出来，不要补数；<br />2. 按类型汇总每年的用量、金额、平均单价；<br />3. 找出金额或用量同比变化超过 30% 的月份，按变化幅度排序；<br />4. 对每个异常月份给出 3 个最可能的原因，并标注「需现场确认」。<br /><br />不要估算缺失数据，不要给节能建议，只输出表格和异常清单。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">它返回了三张表：每年汇总、同比异常清单、需要现场确认的项。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">第一轮它标了 7 个缺失月份，我核对后发现 3 个是抄表跨期，不是真缺；另外 4 个是换表。这个「先列出来、不要补」的约束，省了我很多事。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">异常清单里有一条我没想到：2023 年 7 月电费 486 元，不只是空调开得多，还因为那个月跨了第三档电价。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">这就是我想要的：不是告诉我「省点电」，而是告诉我「哪个月、哪一项、为什么」。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">后来我又让它按季节分组，把夏天和冬天的基线分开，异常才更准。</p>
+
+<p style="margin:52px 0 0;"><span style="display:inline-block;background:#d9482b;color:#ffffff;font-size:18px;font-weight:bold;padding:3px 14px;border-radius:7px;">04</span></p>
+<p style="font-size:21px;font-weight:bold;color:#1f2328;margin:14px 0 24px;border-bottom:3px solid #d9482b;padding-bottom:10px;">图怎么画：让 AI 写代码，我自己跑</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">图我没有让 AI 直接画。它画出来的图，十次有八次标签重叠。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">我让它写了一段 matplotlib 代码，自己跑。x 轴是 36 个月，柱子是每月总支出，三条线是电、水、气。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">异常月份用红点标出来，旁边写上金额。代码我改了两处：一次是中文字体，一次是把右轴的单位对齐。画图加改代码 34 分钟。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">双轴图容易骗人，我特意把左右轴的零点对齐，不然水电气的波动看起来会比实际夸张。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">如果你不会跑代码，用 Excel 的数据透视表也能做，就是多花点时间。Excel 的图也能看，只是改一次颜色要点五次鼠标。</p>
+
+<p style="margin:52px 0 0;"><span style="display:inline-block;background:#d9482b;color:#ffffff;font-size:18px;font-weight:bold;padding:3px 14px;border-radius:7px;">05</span></p>
+<p style="font-size:21px;font-weight:bold;color:#1f2328;margin:14px 0 24px;border-bottom:3px solid #d9482b;padding-bottom:10px;">三个坑</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 8px;"><strong style="color:#d9482b;">一、账单周期不是自然月。</strong></p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">抄表日可能是每月 25 号，也可能隔月。直接按「出账月」加总，会把两个月挤成一个月，异常就看不出来了。用账单周期，别偷懒。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">我第一版就是按出账月做的，2023 年 7 月和 8 月被并成一条，电费峰值直接消失了。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 8px;"><strong style="color:#d9482b;">二、阶梯单价会变。</strong></p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">别用固定单价反推用量。到了第三档，单价会跳，反推出来的数字全是错的。以账单上的金额和用量为准，单价只做参考。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">2023 年 7 月跨到第三档，单价从 0.58 跳到 0.83。用 0.58 反推，用量会多算 40%。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 8px;"><strong style="color:#d9482b;">三、缺失月份别让 AI 补。</strong></p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">换房、过户、App 改版，都会缺数据。缺就标空，图上看断点，别插值。AI 一补数，整张图的结论就不可信了。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">我有 4 个月是空的。第一版让 AI 用前后平均值补，图画出来很顺，但结论全错。</p>
+
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">2 小时 12 分，换来一张图和一个漏水的马桶。这笔时间花得值。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">下一篇，我准备试 4 个 AI 做同一份搬家清单，看谁能不漏东西。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">在公众号后台回复关键词「账单」，我把三表合一模板、分析提示词和三个坑的检查清单打包好了。</p>
