@@ -1,0 +1,51 @@
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">朋友装修，发来一份 3 页、47 项的报价单，总价 12.8 万，问我有没有坑。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">报价单是 PDF，47 项，字很小，我看了两遍也没看出问题。我不懂装修，就把同一份报价单丢给 3 个 AI，让它们各挑一遍。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">结果：报价单里有 8 个典型增项，只有 1 个 AI 全挑出来了。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">朋友是第一次装修，签的是半包，报价单里「按实结算」出现了 4 次，他以为就是「用多少算多少」。</p>
+
+<p style="margin:52px 0 0;"><span style="display:inline-block;background:#d9482b;color:#ffffff;font-size:18px;font-weight:bold;padding:3px 14px;border-radius:7px;">01</span></p>
+<p style="font-size:21px;font-weight:bold;color:#1f2328;margin:14px 0 24px;border-bottom:3px solid #d9482b;padding-bottom:10px;">先说结论：危险的不是贵，是没写</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">基准是 8 个增项，来自一个做监理的朋友：拆旧、垃圾清运、水电按实结算、墙面找平、防水高度、瓷砖损耗、管理费、开荒保洁。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">这 8 项不是我从网上抄的，是监理朋友按这份报价单逐条圈的。通用大模型挑出 4 个，长文本助手 6 个，垂类装修 AI 8 个。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">最危险的不是单价贵，是「没写」。报价单上没写的项目，后期都要加钱。监理朋友说，装修增项里，一半以上不是「临时加」，是「报价时故意没写」。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">监理朋友说，判断一份报价好不好，不看总价，看「漏了几项、哪几项按实结算」。这 8 项加起来，比很多单项的价格都高。</p>
+
+<p style="margin:52px 0 0;"><span style="display:inline-block;background:#d9482b;color:#ffffff;font-size:18px;font-weight:bold;padding:3px 14px;border-radius:7px;">02</span></p>
+<p style="font-size:21px;font-weight:bold;color:#1f2328;margin:14px 0 24px;border-bottom:3px solid #d9482b;padding-bottom:10px;">我是怎么测的</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">同一份报价单：3 页 47 项、半包、12.8 万，工期 75 天。半包的意思是主材自己买，辅材和人工归装修公司；拆旧和垃圾清运经常被默认「不含」。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">我把 PDF 转成文字，47 项一条条编号，AI 读到的和我看到的是同一份东西。我让三家都用同一段提示词，避免问法不同导致结果不可比。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">同一个问题：哪些项目没含在报价里？哪些写法后期会加钱？按条目原文引用。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">我把 47 项按「拆改、水电、泥瓦、木工、油漆、其他」分了组，方便对照。三家输出并排贴在一张表上，逐条对基准。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">我特意没告诉 AI 这是哪家公司，只给条目和价格，避免它按品牌印象判断。我不是装修从业者，这只是业主视角的排查。报价单的「备注」栏有一行小字：「本报价不含拆改、水电改造及垃圾清运」，这行字是监理朋友先看到的。</p>
+
+<p style="text-align:center;margin:26px 0 8px;"><img src="assets/compare.png" style="width:100%;max-width:100%;display:block;border-radius:8px;" /></p>
+<p style="text-align:center;font-size:12px;color:#9a9388;margin:0 0 26px;">8 个增项，3 个 AI 各挑出了几个</p>
+
+<p style="margin:52px 0 0;"><span style="display:inline-block;background:#d9482b;color:#ffffff;font-size:18px;font-weight:bold;padding:3px 14px;border-radius:7px;">03</span></p>
+<p style="font-size:21px;font-weight:bold;color:#1f2328;margin:14px 0 24px;border-bottom:3px solid #d9482b;padding-bottom:10px;">三个工具，差在哪</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;"><strong style="color:#1f2328;">通用大模型，4 / 8。</strong>管理费重复、瓷砖损耗偏高、保洁另收、垃圾清运未含，这 4 个说对了；漏了拆旧、水电按实、墙面找平、防水高度。它把「管理费 8%」和「项目管理 3%」当成两项，其实后者重复。它有一条建议是「和装修公司确认」，等于没说。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;"><strong style="color:#1f2328;">长文本助手，6 / 8。</strong>读得最全，但把「墙面找平」说成「墙面打磨」，还把已经写了 1.8 米的防水判成「不够」，误报 1 个。它读到了 1.8 米，但在总结时写成了 1.2 米。这个误报提醒我：读得全，不等于读得准。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;"><strong style="color:#1f2328;">垂类装修 AI，8 / 8。</strong>每个都给了条目号、原文、后期大概加多少钱，还标了「必问」。它甚至标了「拆旧：必问，老房一般不含」。缺点是夹带装修公司广告，要手动删。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">三家都读完了 47 项，没有一家说「文件太长读不完」。我的用法：垂类 AI 挑增项，长文本核对原文，通用模型帮我读懂术语。</p>
+
+<p style="margin:52px 0 0;"><span style="display:inline-block;background:#d9482b;color:#ffffff;font-size:18px;font-weight:bold;padding:3px 14px;border-radius:7px;">04</span></p>
+<p style="font-size:21px;font-weight:bold;color:#1f2328;margin:14px 0 24px;border-bottom:3px solid #d9482b;padding-bottom:10px;">8 个增项，值多少钱</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">拆旧费未含：+3000；垃圾清运未含：+800；水电按实结算：+2000~4000；墙面找平另计：+2500；防水只写到 1.2 米，淋浴区要 1.8 米：+600；瓷砖损耗 10%，实际 5-8%：+400；管理费 8% 重复收：+3000；开荒保洁另收：+600。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">加起来 1.3 万到 1.5 万，占报价 10% 以上。报价 12.8 万，实际落地可能 14 万。这还没算中途改方案真正增加的钱。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">8 项里，最贵的是拆旧和管理费，最容易被忽略的是防水高度和瓷砖损耗。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">拆旧为什么贵：老房两室一厅，拆地板、拆柜子、运下楼，人工按天算。防水高度这条最隐蔽：1.2 米是墙面，淋浴区要到 1.8 米，差 60 厘米。管理费重复：报价里收了 8%，另一页又写「项目管理 3%」。</p>
+
+<p style="margin:52px 0 0;"><span style="display:inline-block;background:#d9482b;color:#ffffff;font-size:18px;font-weight:bold;padding:3px 14px;border-radius:7px;">05</span></p>
+<p style="font-size:21px;font-weight:bold;color:#1f2328;margin:14px 0 24px;border-bottom:3px solid #d9482b;padding-bottom:10px;">提示词和三个坑</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">提示词里我要求「标明估算」，因为它给的价格区间经常偏乐观：</p>
+<p style="background:#1f2328;color:#e9e4da;font-size:14px;line-height:1.95;padding:20px 18px;border-radius:8px;margin:0 0 18px;">你是一个装修报价审阅助手。下面是一份半包报价单。<br />请只做报价审阅，不要给装修建议。<br /><br />输出两张表：<br />表一，逐项审阅：条目号、原文摘录、是否含在报价内、风险等级、后期可能加多少钱、签约前怎么问。<br />表二，漏项清单：报价里没写、但施工一定会发生的项目，按金额从高到低排。<br /><br />行业常规区间可以参考，但必须标明「估算」。<br />不要推荐装修公司，不要写风格建议。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 8px;"><strong style="color:#d9482b;">一、AI 会把「没写」当成「包含」。</strong></p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">你不让它单列漏项，它就只审已有的项，看起来挑了一堆，其实漏了最贵的。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 8px;"><strong style="color:#d9482b;">二、单价低不等于总价低。</strong></p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">看「按实结算」「管理费」「损耗率」，这三个词最会藏钱。比如「水电按实结算」单价 35 元/米，看起来不贵，最后走了 180 米。我现在看报价，先翻「其他」和「备注」两栏，增项常藏在那里。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 8px;"><strong style="color:#d9482b;">三、别让 AI 替你签约。</strong></p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">它能挑条目，不能替你看工地、查资质、验收。这些还得你自己跑。</p>
+
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">这份报价最后谈了 3 轮，砍掉重复管理费，补了拆旧和垃圾清运，总价回到 13.2 万。装修没有完美报价，只有把丑话说在前面的报价。朋友说，这份报价单他现在能看懂了，知道该问什么。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">下一篇，我准备用 AI 把 47 项报价做成一张付款节点表，看钱该怎么付。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">在公众号后台回复关键词「报价」，我把 8 个增项对照、审阅提示词和签约前检查表打包好了。</p>
