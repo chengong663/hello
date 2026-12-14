@@ -1,0 +1,48 @@
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">上一篇说，要用 AI 把工地视频转成验收记录。我录了一段 3 分钟的水电验收视频，丢给 3 个 AI。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">视频是我自己拍的，横屏，手有点抖，收音也一般。画面里有打压表、配电箱、走线管，我提前列了 12 个可核对事实。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">结果：1 个能直接签字，1 个改一半，1 个基本不能用。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">为什么拍视频而不是拍照：水电是隐蔽工程，封槽前只有一次机会。照片能证明「长这样」，视频能证明「读数从多少走到多少」。</p>
+
+<p style="margin:52px 0 0;"><span style="display:inline-block;background:#d9482b;color:#ffffff;font-size:18px;font-weight:bold;padding:3px 14px;border-radius:7px;">01</span></p>
+<p style="font-size:21px;font-weight:bold;color:#1f2328;margin:14px 0 24px;border-bottom:3px solid #d9482b;padding-bottom:10px;">先说结论：差距在时间点</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">评分 4 项，每项 5 分：事实准确、时间点、可核对、可直接用。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">多模态助手 17/20，视频原生模型 15/20，通用大模型 10/20。评分是我自己打的，不是模型自评；同样的视频、同样的提示词。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">差距不在文笔，在「有没有时间点」和「敢不敢写待确认」。没有时间点的记录，回头没法复核。17 分和 15 分看着接近，差的是「能不能直接用」。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">我原本以为通用模型会最好，因为它最能写。结果它写得最像人，却最不能用。</p>
+
+<p style="margin:52px 0 0;"><span style="display:inline-block;background:#d9482b;color:#ffffff;font-size:18px;font-weight:bold;padding:3px 14px;border-radius:7px;">02</span></p>
+<p style="font-size:21px;font-weight:bold;color:#1f2328;margin:14px 0 24px;border-bottom:3px solid #d9482b;padding-bottom:10px;">基准：12 个可核对事实</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">打压 0.8MPa，30 分钟指针 0.79；配电箱 12 回路，标签齐全；线管间距 1.2 米；强弱电交叉处包锡纸；厨房单独 4 平方线；卫生间等电位端子；总开带漏保；线盒里没有水泥。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">这些不是我看出来的，是监理提前给的验收清单。我拿着清单看视频，逐条对。12 项里有 9 项能在画面里找到，剩下 3 项要靠问。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">比如配电箱回路标签，画面里只扫过 2 秒，要暂停放大才看清；卫生间等电位端子被管子挡住，只能问工长；厨房 4 平方线没有标色，得看线皮印字。12 项清单我按「能看见 / 要问」分了两栏，AI 只负责能看见的那栏。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">所以这场测试不是考 AI 懂不懂水电，是考它能不能把「画面里有什么」老老实实写下来。清单是监理用微信发的，我抄成两栏，打印出来带在身上。</p>
+
+<p style="margin:52px 0 0;"><span style="display:inline-block;background:#d9482b;color:#ffffff;font-size:18px;font-weight:bold;padding:3px 14px;border-radius:7px;">03</span></p>
+<p style="font-size:21px;font-weight:bold;color:#1f2328;margin:14px 0 24px;border-bottom:3px solid #d9482b;padding-bottom:10px;">三家差在哪</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;"><strong style="color:#1f2328;">通用大模型，10 / 20。</strong>写得最像文章：「施工规范、工艺良好、建议保持」。12 个事实只对了 4 个，没有一个时间点。它不是在记录，是在写评语。它还写「建议业主保持现场整洁」，跟验收没关系。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;"><strong style="color:#1f2328;">视频原生模型，15 / 20。</strong>能说「第 38 秒，打压表」，时间点准；但把 0.79 读成 0.75，还漏了强弱电交叉包锡纸。它甚至给了 3 个时间点，但两个对不上画面。数字读错，记录就不能当证据。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;"><strong style="color:#1f2328;">多模态助手，17 / 20。</strong>12 项里 10 项准，2 项标「待确认」，每项给时间点和截图位置。它写「第 1 分 12 秒，强弱电交叉处包锡纸，待确认是否全段」。可以直接打印签字。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">差的那 3 分，2 分扣在读数字，1 分扣在它没主动说「这一项没拍到」。三家的输出我都打印出来，用荧光笔标时间点，没标的直接划掉。通用模型那 4 个对的，还是清单里最显眼的：配电箱、打压表、线管、漏保。</p>
+
+<p style="text-align:center;margin:26px 0 8px;"><img src="assets/compare.png" style="width:100%;max-width:100%;display:block;border-radius:8px;" /></p>
+<p style="text-align:center;font-size:12px;color:#9a9388;margin:0 0 26px;">3 个 AI 的验收记录，4 项各 5 分</p>
+
+<p style="margin:52px 0 0;"><span style="display:inline-block;background:#d9482b;color:#ffffff;font-size:18px;font-weight:bold;padding:3px 14px;border-radius:7px;">04</span></p>
+<p style="font-size:21px;font-weight:bold;color:#1f2328;margin:14px 0 24px;border-bottom:3px solid #d9482b;padding-bottom:10px;">把它当记录员，别当专家</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">提示词的核心就一句：只写画面里能看到的，每条给时间点。</p>
+<p style="background:#1f2328;color:#e9e4da;font-size:14px;line-height:1.95;padding:20px 18px;border-radius:8px;margin:0 0 18px;">你是一个工地验收记录员。下面是一段 3 分钟的水电验收视频，以及我列好的验收清单。<br /><br />请输出一张表，列：时间点、画面内容、读数（照抄）、对应清单项、是否符合、是否建议截图。<br /><br />规则：<br />1. 只写视频里能直接看到的事实，不要推断，不要评价「规范」「良好」；<br />2. 每条必须有时间点，没有时间点的条目删掉；<br />3. 读数照抄，看不清就写「待确认」，不要猜；<br />4. 清单里有、视频里没拍到的项，单列「未拍到」；<br />5. 不要给整改建议，只做记录。<br /><br />输出表格，不要写总结。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">加了「未拍到」这一列之后，输出短了一半，但每一条都能拿去对。记录的价值不是全，是准。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">我特意没让它给整改建议，因为记录和建议混在一起，签字的人会分不清哪句是事实。如果视频超过 5 分钟，我会切成 30 秒一段分别跑，避免它只总结头尾。提示词我改了三版，前两版它还是写评语，加了「不要写总结」才收住。</p>
+
+<p style="margin:52px 0 0;"><span style="display:inline-block;background:#d9482b;color:#ffffff;font-size:18px;font-weight:bold;padding:3px 14px;border-radius:7px;">05</span></p>
+<p style="font-size:21px;font-weight:bold;color:#1f2328;margin:14px 0 24px;border-bottom:3px solid #d9482b;padding-bottom:10px;">三个坑</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 8px;"><strong style="color:#d9482b;">一、AI 会补全没拍到的。</strong></p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">它写了「线管固定牢固」，视频里根本没拍到固定件。我回看那一秒，画面里只有管子，没有卡扣。凡是没时间点的描述，都要删。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 8px;"><strong style="color:#d9482b;">二、读数必须人工复核。</strong></p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">0.79 读成 0.75，差 0.04 就可能是不合格。压力表、电表、水表，这三样我只信自己的眼睛。我把视频暂停、放大，才看清指针在 0.79。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 8px;"><strong style="color:#d9482b;">三、记录不是越详细越好。</strong></p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">形容词全删，只留能复核的事实。一页能对完的记录，比三页好看的报告有用。我第一版写了 2 页，工长翻了翻说「看不完」，第二版压到 1 页。</p>
+
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">这份记录最后打印出来，工长签了字，附在付款凭证后面。3 分钟视频，20 分钟整理，省了一次扯皮。如果你也要验收，先列清单再拍，不要拍完再想记录什么。工具再强，验收这件事还是得人到场。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">下一篇，我准备复盘这次装修从报价到验收用 AI 的 5 个环节，哪些真省事，哪些是自找麻烦。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">在公众号后台回复关键词「验收」，我把验收记录模板、视频提示词和三个坑的检查表打包好了。</p>
