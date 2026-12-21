@@ -1,0 +1,43 @@
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">上个月带我妈换了个医院，医生第一句话是「之前怎么治的」。我翻了十分钟手机，照片、报告、处方混在一起，还是没讲清。她一年 14 页检查报告，光是超声就两页，全塞在相册第 300 多张的位置。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">回家我决定做一件事：把家里三个人这一年的就医和用药，整理成一页纸。谁都能看懂，换个医院直接递过去。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">我把同样的材料交给 3 个 AI，看谁能做出一份「能直接给医生看」的档案。结果只有 1 份勉强能用。</p>
+
+<p style="margin:52px 0 0;"><span style="display:inline-block;background:#d9482b;color:#ffffff;font-size:18px;font-weight:bold;padding:3px 14px;border-radius:7px;">01</span></p>
+<p style="font-size:21px;font-weight:bold;color:#1f2328;margin:14px 0 24px;border-bottom:3px solid #d9482b;padding-bottom:10px;">材料只有三样，要求只有一条</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">三样材料：门诊病历照片 6 张、处方 3 张、检查报告 4 份。三个人，分别是常规复查、一次骨折门诊、一次肠胃炎输液。拍照时我把每张都翻正、裁掉桌面，花 5 分钟——这一步省了，后面识别基本都废。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">要求只有一条：<strong style="color:#1f2328;">一页纸，按人分栏，医生扫一眼能看完。</strong>不分栏、超过一页，都不算合格——门诊一分钟，医生不会翻你的三页病史。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">我在提问里固定了四类字段：诊断、用药（含剂量频次）、过敏史、最近检查。这四类是我妈上次住院时护士反复问的四句。字段清单我一共改了三版：第一版 11 个，太多；第二版 6 个，还是多；最后四个，刚好够医生问完。</p>
+
+<p style="margin:52px 0 0;"><span style="display:inline-block;background:#d9482b;color:#ffffff;font-size:18px;font-weight:bold;padding:3px 14px;border-radius:7px;">02</span></p>
+<p style="font-size:21px;font-weight:bold;color:#1f2328;margin:14px 0 24px;border-bottom:3px solid #d9482b;padding-bottom:10px;">三份档案，三种毛病</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;"><strong style="color:#1f2328;">通用 A，写成了一段故事。</strong>读起来最舒服，「患者于今年三月因肠胃不适就诊，予补液治疗后好转」——像病历范文。但一页里塞进三个人，我妈的青霉素过敏只字未提，用药把「每日两次」写成了「每日一次」。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;"><strong style="color:#1f2328;">通用 B，读图很强，时间线很乱。</strong>6 张病历照片它全读出来了，连手写批注都认了个七七八八。但它把 3 月和 9 月两次门诊合并成了「今年两次就诊」，用药也合到了一起——两次不同的病，被它压成一次。它还有 3 处年份写错，其中一处把 2024 年的检查写成了 2025 年。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;"><strong style="color:#1f2328;">结构化 C，最像能用的。</strong>它先反问我字段够不够，再按人分两栏输出，一页刚好。用药写成「阿莫西林 0.5g，每日两次，饭后」这种格式，剂量和频次分开。唯一的问题是过敏史它写「未见记录」——不猜，也不编。它还主动问了一句「要不要加家族史」，我加了：我妈那边有两个高血压。</p>
+
+<p style="text-align:center;margin:26px 0 8px;"><img src="assets/compare.png" style="width:100%;max-width:100%;display:block;border-radius:8px;" /></p>
+<p style="text-align:center;font-size:12px;color:#9a9388;margin:0 0 26px;">三份档案：字段、用药、时间线、能不能给医生看</p>
+
+<p style="margin:52px 0 0;"><span style="display:inline-block;background:#d9482b;color:#ffffff;font-size:18px;font-weight:bold;padding:3px 14px;border-radius:7px;">03</span></p>
+<p style="font-size:21px;font-weight:bold;color:#1f2328;margin:14px 0 24px;border-bottom:3px solid #d9482b;padding-bottom:10px;">差的不是文笔，是三件事</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">一、医生要字段，不要故事。叙事看着专业，实际把关键信息稀释了。我妈的过敏史藏在第三段最后一句，医生根本没翻到。A 那份是三个里最像「可以发家族群」的版本，也正因为读起来完整，我差点直接用了它。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">二、用药剂量不能「归一化」。A 把两次买的同一种药合并成一条，剂量取了后一次。这种事在表格里看不出来，在医生眼里就是错误用药史。同一盒药前后两次买的时间不一样，剂量就可能跟着调，合并等于把两次调药压成一次。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">三、时间线不能合并同类项。两次不同的病、两次不同的门诊，合并之后等于改写了病史。宁可多一行，也别省那一行。</p>
+
+<p style="margin:52px 0 0;"><span style="display:inline-block;background:#d9482b;color:#ffffff;font-size:18px;font-weight:bold;padding:3px 14px;border-radius:7px;">04</span></p>
+<p style="font-size:21px;font-weight:bold;color:#1f2328;margin:14px 0 24px;border-bottom:3px solid #d9482b;padding-bottom:10px;">提示词：先定字段，再填内容</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">关键是别让它「写病史」，让它「填字段」。提示词如下，可以直接复制：</p>
+<p style="background:#1f2328;color:#e9e4da;font-size:14px;line-height:1.95;padding:20px 18px;border-radius:8px;margin:0 0 18px;">下面是我家 3 位家庭成员今年的病历、处方和检查报告。请整理成一份「一页纸就医档案」。<br /><br />格式：每人一栏，只写四类字段——诊断、用药（药名 / 剂量 / 频次 / 起止时间）、过敏史、最近检查结果。<br /><br />规则：<br />1. 不许合并就诊记录，每次就诊单独一行，写清日期；<br />2. 用药剂量和频次照处方原文抄，不许合并、不许换算；<br />3. 过敏史没有记录就写「未见记录」，不要写「无」；<br />4. 不许写病情叙述、不许给治疗建议；<br />5. 总长度控制在一页内，超出就删掉形容词，不要删字段。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">用法：先让它按字段填空，填完我对着处方一条条核剂量，核完再让它压成一页。顺序不能反——先排版再核内容，你会漏掉一整行。</p>
+
+<p style="margin:52px 0 0;"><span style="display:inline-block;background:#d9482b;color:#ffffff;font-size:18px;font-weight:bold;padding:3px 14px;border-radius:7px;">05</span></p>
+<p style="font-size:21px;font-weight:bold;color:#1f2328;margin:14px 0 24px;border-bottom:3px solid #d9482b;padding-bottom:10px;">三个坑</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 8px;"><strong style="color:#d9482b;">一、别让它写「病史小结」。</strong></p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">只要它开始讲故事，两次发作就会被写成一次。要它能直接抄的字段，不要它总结的句子。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 8px;"><strong style="color:#d9482b;">二、「每日一次」和「每日两次」只差一个字。</strong></p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">这种错 AI 犯得毫无声响，因为它读起来合理。核的时候只盯剂量和频次两列，一列一列往下看，别的先放过。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 8px;"><strong style="color:#d9482b;">三、过敏史它不敢写，你得自己填。</strong></p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">这是医生最先问、也最容易出事的一栏。三个 AI 里有两个直接跳过，一个写「未见记录」。我最后用红笔手写补上，就写在诊断下面。「无」和「未见记录」是两回事：一个是确认没有，一个是根本没查过，写错会让医生误判。</p>
+
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">这份一页纸我打印了三份，塞进各自的病历袋。上周末又去了趟医院，医生看完只说了一句「这个清楚」。模板我自己也在用，每次看病前更新一行，一年下来应该不会再有「翻十分钟手机」那种场面。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">下一篇，我准备把这两周用 AI 处理体检、复查、就医档案的流程整体复盘一遍，算算到底省了多少时间，又添了多少麻烦。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">在公众号后台回复关键词「档案」，我把这页模板和字段提示词打包好了。</p>
