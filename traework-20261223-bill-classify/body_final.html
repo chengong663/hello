@@ -1,0 +1,44 @@
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">上周末想看清一件事：这一年钱花在哪了。支付宝和微信都能导出全年账单，两个 CSV 一拼，12 个月，2147 笔。起因很朴素：年初定的存钱目标差了一截，我却说不清差在哪。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">我把同一份账单交给 3 个 AI，让它们算出总支出和品类占比。结果：3 个答案，最大差 6000 块。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">谁对谁错我不猜，我自己拿表格软件算了一遍当标准答案：8.6 万。</p>
+
+<p style="margin:52px 0 0;"><span style="display:inline-block;background:#d9482b;color:#ffffff;font-size:18px;font-weight:bold;padding:3px 14px;border-radius:7px;">01</span></p>
+<p style="font-size:21px;font-weight:bold;color:#1f2328;margin:14px 0 24px;border-bottom:3px solid #d9482b;padding-bottom:10px;">先说清洗：不清洗，问什么都白问</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">原始 2147 笔里混着几样不能算支出的东西：转账给家人、信用卡还款、退款、红包收发。不清洗，AI 会把这些全算成消费——我第一次就撞在这上面。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">我用表格筛了四类关键词：「还款」「转账」「退款」「红包」，删掉 311 笔，剩 1836 笔。这一步花 15 分钟，是整件事里最值钱的 15 分钟。清洗完我把总数抄在纸上，后面三个 AI 的答案都对着这个数比。筛的时候还漏了两类，第二次才补上：「管理费用」其实是基金申赎，「分期」是分期手续费，都不算消费。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">顺便说一句：两个平台的导出格式不一样，支付宝有「交易分类」，微信基本只有商户名。品类判断基本等于从零做。我还自己加了一列「月份」，因为不告诉它格式，它不会自己按月份拆。</p>
+
+<p style="margin:52px 0 0;"><span style="display:inline-block;background:#d9482b;color:#ffffff;font-size:18px;font-weight:bold;padding:3px 14px;border-radius:7px;">02</span></p>
+<p style="font-size:21px;font-weight:bold;color:#1f2328;margin:14px 0 24px;border-bottom:3px solid #d9482b;padding-bottom:10px;">三个答案，差在哪</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;"><strong style="color:#1f2328;">通用 A，9.2 万。</strong>它直接读 CSV 求和，速度最快。多出的 6000 块很具体：3 笔信用卡还款，每笔 2000，被它当成消费。我问它为什么没剔除，它说「记录里看不出这是还款」——其实备注栏写着。我把带备注的那几行单独发过去，它才承认看漏了。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;"><strong style="color:#1f2328;">表格 B，8.6 万，但品类只有四类。</strong>总额一分不差，可它把 31% 的支出塞进「其他」。这个数看着对，实际没法用——你没法从「其他 2.7 万」里看出该省哪一块。我让它把品类加到 10 个，它加了，但有 6 个空着，因为它只认得自己见过的商户名。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;"><strong style="color:#1f2328;">结构化 C，8.58 万，11 个品类。</strong>差了 200 块，是两笔退款没做冲抵。品类它分得最细，还标出了每一类的 Top 3 商户，我的「餐饮」里前三名是三家便利店。它还每个品类写了一句结论，比如「买菜比外卖多，但外卖单笔更高」——这话我自己也能推出来，它只是省了我算的时间。</p>
+
+<p style="text-align:center;margin:26px 0 8px;"><img src="http://mmbiz.qpic.cn/sz_mmbiz_png/EFiamDibf71Ur2VibX2VMspvX4vElr2YnXibopwBiakibibEWQoaHNHNU9fFsSvibGTHdVZPg0FuR1F6OVZZsic4Qlj2Q1YY7GcxKgPw6EVibKjD7qYM8/0?from=appmsg" style="width:100%;max-width:100%;display:block;border-radius:8px;" /></p>
+<p style="text-align:center;font-size:12px;color:#9a9388;margin:0 0 26px;">同一份 1836 笔账单，三个 AI 的结果</p>
+
+<p style="margin:52px 0 0;"><span style="display:inline-block;background:#d9482b;color:#ffffff;font-size:18px;font-weight:bold;padding:3px 14px;border-radius:7px;">03</span></p>
+<p style="font-size:21px;font-weight:bold;color:#1f2328;margin:14px 0 24px;border-bottom:3px solid #d9482b;padding-bottom:10px;">错法只有三种，跟这两周一个套路</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">一、把「钱的流动」当成「钱的支出」。还款、转账、退款都是流动，不是消费。AI 不看备注，只看金额，这三类全会算进去。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">二、只会分大类，不敢下判断。四类分法永远正确，也永远没用。「其他」占到三成，说明分类工作其实没做。这点最隐蔽：它不会报错，只会给你一个看起来很完整的表。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">三、退款不做冲抵。买了一件退了一件，账单上是两笔，AI 只加不减，200 块就这么多出来。金额小，但方向错。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">跟体检那次一样：错的都不是算术，是对规则的理解。它算得比你快，但它不知道「还款」在你的账本里不算花钱。我拿标准答案逐条比过：A 总额差 6000，B 总额零差，C 差 200。可只看总额，B 会拿第一——这恰恰是最危险的地方。</p>
+
+<p style="margin:52px 0 0;"><span style="display:inline-block;background:#d9482b;color:#ffffff;font-size:18px;font-weight:bold;padding:3px 14px;border-radius:7px;">04</span></p>
+<p style="font-size:21px;font-weight:bold;color:#1f2328;margin:14px 0 24px;border-bottom:3px solid #d9482b;padding-bottom:10px;">提示词：先定品类表，再让它分类</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">三次里最有效的一招，是先把品类表写死，逼它在固定选项里选，不许它自己发挥成「其他」。这招是在做复查清单那次学的：选项越少，它越不敢自由发挥。</p>
+<p style="background:#1f2328;color:#e9e4da;font-size:14px;line-height:1.95;padding:20px 18px;border-radius:8px;margin:0 0 18px;">下面是我一年的账单 CSV（已剔除还款、转账、退款、红包）。<br /><br />第一步：只做分类，不改金额。品类只能从这 11 个里选：餐饮、买菜、交通、居住、医疗、日用、服饰、娱乐、学习、人情、其他。判不准就选「其他」，不要编新品类。<br /><br />第二步：输出三张表——①各品类合计与占比；②「其他」里的每一笔及金额；③按金额排序的 Top 10 商户，并标注所属品类。<br /><br />第三步：指出你认为分类可能有争议的 5 笔，说明理由。<br /><br />规则：不许合并多笔记录，不许把退款算作支出，合计必须等于我给的总额。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">用法：第三步别跳。它列出的 5 笔争议，正好是我看一眼就能定下来的；它自己定不下来的，一般也是真难分的。我一条条标「对 / 改」，标完再让它重算一次。</p>
+
+<p style="margin:52px 0 0;"><span style="display:inline-block;background:#d9482b;color:#ffffff;font-size:18px;font-weight:bold;padding:3px 14px;border-radius:7px;">05</span></p>
+<p style="font-size:21px;font-weight:bold;color:#1f2328;margin:14px 0 24px;border-bottom:3px solid #d9482b;padding-bottom:10px;">三个坑</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 8px;"><strong style="color:#d9482b;">一、不先清洗就直接问。</strong></p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">2147 笔里 311 笔不属于消费。清洗 15 分钟，能省掉后面半小时的争论，也能避免你记住一个错的总数。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 8px;"><strong style="color:#d9482b;">二、接受「其他」这个大口袋。</strong></p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">「其他」超过 15% 就说明分类没做完。让它把「其他」逐笔列出来，你再补规则，第二轮能压到 8% 以下。我第二轮给了 5 条补充规则，比如「便利店一律算餐饮」，直接降到 9%。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 8px;"><strong style="color:#d9482b;">三、只信它报的总额。</strong></p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">总额对、分类错，是最容易骗过人的组合。看三个数：总额、最大单类占比、「其他」占比。三个都对，这份账才算能用。只错一处，比两处都错更难发现。</p>
+
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">最后那张图我贴在书桌上，准备留到明年年底，两张摆一起再看一次。真正让我停住的是便利店那行——一年的「餐饮」里，超过四成是随手买的。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">下一篇，我准备拿这份分类去试一件事：让 AI 按我自己的消费习惯排一份「省钱顺序」，看它排的跟我实际能改的是不是一回事。</p>
+<p style="font-size:17px;line-height:1.95;color:#2b2f33;margin:0 0 18px;">在公众号后台回复关键词「账单」，我把 11 个品类表和这份提示词打包好了。</p>
